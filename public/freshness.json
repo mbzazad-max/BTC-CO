@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-17 00:19 UTC",
- "checked_at": 1797466756,
- "input_hash": "638e50ab7ac4c7c845597b7f603e5352264a32507e91a12a80811454e9839550",
+ "generated": "2026-12-17 16:09 UTC",
+ "checked_at": 1797523782,
+ "input_hash": "92828c89ec1f44e88bf2818610ced55bcacf7c6c4a6c2ae2143d943000a0b023",
  "series": [
   {
    "id": "binance/AAVEUSDT/1D",
@@ -381,10 +381,10 @@
    "symbol": "USDC.D",
    "tf": "4H",
    "period_s": 14400,
-   "last_open": 1797451200,
-   "last_close": 1797465600,
-   "fetched_at": 1797466612,
-   "rows": 2100,
+   "last_open": 1797508800,
+   "last_close": 1797523200,
+   "fetched_at": 1797523626,
+   "rows": 2104,
    "frozen": false
   },
   {
@@ -405,10 +405,10 @@
    "symbol": "USDT.D",
    "tf": "4H",
    "period_s": 14400,
-   "last_open": 1797451200,
-   "last_close": 1797465600,
-   "fetched_at": 1797466601,
-   "rows": 6486,
+   "last_open": 1797508800,
+   "last_close": 1797523200,
+   "fetched_at": 1797523615,
+   "rows": 6490,
    "frozen": false
   }
  ],
